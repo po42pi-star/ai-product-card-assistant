@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+.node_modules/
+node_modules/
+dist/
+studio_data/
+__pycache__/
+.pytest_cache/
+playwright-report/
+test-results/
+.DS_Store
+/prompt/PROJECT-START.md
+/Карточки товаров — сценарий Анны и его возможное применение.md
+/Карточки товаров — сценарий Анны и его возможное применение.md
